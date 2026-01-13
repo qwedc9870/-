@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Валидация формы</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="form-container">
+        <h2>Регистрация</h2>
+        <form id="form">
+            <input type="text" id="name" placeholder="Имя">
+            <input type="text" id="email" placeholder="Email">
+            <input type="password" id="password" placeholder="Пароль">
+            <input type="password" id="passwordConfirm" placeholder="Повторите пароль">
+            <input type="number" id="age" placeholder="Возраст">
+            <div class="checkbox-row">
+                <input type="checkbox" id="agreement">
+                <label for="agreement">Я согласен с правилами</label>
+            </div>
+            <button type="submit">Отправить</button>
+        </form>
+        <ul id="errors"></ul>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
